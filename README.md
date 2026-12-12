@@ -96,3 +96,4 @@ outputs/
 1. Open `heart_segmentation_colab.ipynb` in [Google Colab](https://colab.research.google.com/).
 2. Go to **Runtime → Change runtime type**, select **A100 GPU** (or **L4 / T4 GPU**) and enable **High-RAM**.
 3. Run **Runtime → Run all** and authorize Google Drive access when prompted.
+
