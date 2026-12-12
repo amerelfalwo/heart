@@ -23,3 +23,4 @@ frontend/dist/
 .env.*
 .DS_Store
 *.log
+
